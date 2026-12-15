@@ -2,6 +2,8 @@
 
 A semantic and responsive blog post page built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Blog-Post-Page/](https://tinapaaay.github.io/Blog-Post-Page/)
+
 This project presents one long-form blog post about learning web development through small projects. It uses meaningful HTML elements for article content, then adds a clean reading-focused design with CSS.
 
 ## Features
